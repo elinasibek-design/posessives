@@ -1,0 +1,770 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Possessive ’s lesson</title>
+<meta name="claude:search" content="An interactive one-hour English grammar lesson on possessive ’s, s’ and whose for an A2 learner. It moves stage by stage: a mystery-bag lead-in, a short reading with a matching game, guided-discovery questions that build the rule, a quiz, a memory game, family riddles, a spinning question wheel and a gift-shop role-play. Styled like an elegant boutique brochure in cream, burgundy, sage and coral with a floral cover.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday learning: warm, elegant, like a boutique brochure
+   IDEA a perfume-house collaboration deck turned into a lesson: cover card, contents, slide-like stages
+   PICTURE a begonia field behind the cover; hand-drawn objects in every game
+   COLOUR cream ground, burgundy and sage fields, coral accent, blush tiles
+   TYPE Playfair Display italic titles + Montserrat text
+   LAYOUT cover over flowers, contents row, one stage at a time: coloured side panel + work area; stacked on phones */
+:root{color-scheme:light dark;--bg:light-dark(#FBF1E6,#1A1011);--card:light-dark(#FFF9F3,#251718);--ink:light-dark(#3B1517,#F6E8DD);--soft:light-dark(#7A5651,#CDB4AA);--head:light-dark(#6B1E23,#F4BFAE);--wine:light-dark(#5E1A1F,#4E161B);--sage:light-dark(#646F4B,#4C5638);--blush:light-dark(#F6DDCD,#3A2324);--line:light-dark(#EAD5C6,#432C2D);--tn:light-dark(#EEF0E3,#22271A);--on:#FBF1E6;--btn:#C63D36}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,h4{font-family:"Playfair Display",Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em;text-wrap:balance;margin:0}
+p{margin:0 0 10px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #E8A33D;outline-offset:2px}
+mark{background:color-mix(in srgb,#E0574F 24%,transparent);color:inherit;border-radius:5px;padding:0 3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="sprig" viewBox="0 0 120 120"><g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 114C40 86 58 54 96 10"/><path d="M40 84c-14-2-24 4-28 14 12 2 22-4 28-14z"/><path d="M40 84c2-14 12-22 24-22-2 12-12 20-24 22z"/><path d="M58 58c-14-4-24 0-30 10 12 4 22 0 30-10z"/><path d="M58 58c4-14 14-20 26-18-4 12-14 18-26 18z"/><path d="M78 34c-12-6-22-4-28 4 10 6 20 4 28-4z"/><path d="M78 34c4-12 12-16 22-14-4 10-12 14-22 14z"/></g></symbol></svg>
+
+<style>
+.hero{position:relative;background:#232819;padding:clamp(96px,13vw,160px) max(5vw,16px) clamp(22px,4vw,44px);overflow:hidden}
+.hero>svg{position:absolute;inset:0;width:100%;height:100%}
+.cover{position:relative;max-width:1240px;margin:0 auto;background:var(--card);border-radius:26px;padding:clamp(22px,3.4vw,40px);display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:28px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:500;margin-bottom:18px;font-size:17px}
+.mono{width:52px;height:52px;flex:none;border-radius:10px;background:var(--wine);color:var(--on);display:grid;place-items:center;font:italic 600 28px/1 "Playfair Display",Georgia,serif}
+.cover h1{font-size:clamp(46px,7vw,84px);color:var(--head)}
+.sub{font-size:clamp(17px,1.8vw,21px);margin:16px 0 8px;max-width:34ch}
+.date{color:var(--soft);margin:0}
+.facts{border-left:2px solid #C9A46A;padding-left:26px;align-self:center;display:grid;gap:8px}
+.facts p{margin:0}
+.facts b{display:inline-block;width:5.6em;color:var(--soft);font-weight:600}
+.facts .btn{justify-self:start;margin-top:8px}
+@media(max-width:720px){.cover{grid-template-columns:minmax(0,1fr);gap:18px}.facts{border-left:0;border-top:2px solid #C9A46A;padding:16px 0 0}}
+</style>
+<header class="hero">
+  <svg id="flora" viewBox="0 0 1200 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
+  <div class="cover">
+    <div>
+      <div class="brand"><span class="mono">’s</span><span>Natasha’s English lesson</span></div>
+      <h1>Possessive ’s</h1>
+      <p class="sub">Whose is it? People, their things and their presents, with games and lots of speaking.</p>
+      <p class="date">December 2026</p>
+    </div>
+    <div class="facts">
+      <p><b>Level</b>A2</p>
+      <p><b>Time</b>60 minutes, online</p>
+      <p><b>Grammar</b>’s, s’, children’s, whose</p>
+      <p><b>Focus</b>speaking</p>
+      
+    </div>
+  </div>
+</header>
+
+<style>
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.plan h2{font-style:italic;font-size:30px;color:var(--head)}
+.toc{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:16px 0 24px;padding:0}
+.toc button{display:flex;align-items:center;gap:10px;min-height:44px;padding:6px 16px 6px 6px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-weight:500;font-size:15px}
+.toc .n{width:32px;height:32px;flex:none;border-radius:50%;background:var(--btn);color:#FFF6EE;display:grid;place-items:center;font-weight:700;font-size:14px}
+.toc .t{font-size:13px;color:var(--soft)}
+.toc button[aria-current=step]{background:var(--wine);color:var(--on);border-color:var(--wine)}
+.toc button[aria-current=step] .t{color:var(--on)}
+.toc li{flex:none}
+@media(max-width:600px){.toc{position:relative;flex-wrap:nowrap;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px;margin-inline:-16px;padding-inline:16px}.toc li{scroll-snap-align:start}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:10px 22px;border:0;border-radius:999px;background:var(--btn);color:#FFF6EE;font-weight:600;text-align:center}
+.btn:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:default;filter:none}
+.btn.ghost{background:transparent;color:var(--head);box-shadow:inset 0 0 0 1.5px currentColor}
+.facts .btn.ghost{color:var(--head)}
+.opt{min-height:44px;padding:10px 16px;border-radius:14px;border:1.5px solid var(--line);background:var(--card);text-align:left;font-weight:500}
+.opt:hover:not(:disabled){border-color:var(--head)}
+.opt:disabled{cursor:default}
+.opt.sel{border-color:var(--head);box-shadow:inset 0 0 0 1.5px var(--head)}
+.opt.ok{background:var(--sage);border-color:var(--sage);color:var(--on)}
+.opt.bad{border-color:var(--btn);color:var(--btn);text-decoration:line-through}
+.no{animation:shake .35s}
+@keyframes shake{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+@keyframes pop{from{transform:scale(.85);opacity:0}}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:960px){.cols{grid-template-columns:minmax(0,1fr)}}
+.panel{background:var(--blush);border-radius:20px;padding:20px 22px}
+.main h3{font-style:italic;font-size:24px;color:var(--head);margin-bottom:10px}
+.panel ul,.panel ol{margin:0 0 10px;padding-left:20px}
+.panel li{margin-bottom:4px}
+.say{color:var(--soft);font-size:15px}
+.small{font-size:13px;color:var(--soft);margin:0}
+.tile{background:#F8E5D8;color:#3B1517;border-radius:16px;display:grid;place-items:center;align-content:center;text-align:center;padding:12px}
+.ic{width:56px;height:56px;display:block}
+.ic .w{fill:#6B1E23}.ic .c{fill:#E0574F}.ic .p{fill:#F2A99A}.ic .s{fill:#6E7A55}.ic .g{fill:#D9A441}.ic .k{fill:#FFF8F0}.ic .d{fill:#3B1517}
+.ic .o{fill:none;stroke:#3B1517;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.ic .ow{fill:none;stroke:#6B1E23;stroke-width:4;stroke-linecap:round}
+.stage{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);background:var(--card);border-radius:24px;overflow:hidden;border:1px solid var(--line)}
+.side{position:relative;padding:30px 28px 130px;color:var(--on);background:var(--wine)}
+.stage.sg .side{background:var(--sage)}
+.side .meta{font-size:14px;opacity:.85;margin:0 0 14px}
+.side h2{font-style:italic;font-size:clamp(32px,3.4vw,42px);margin-bottom:16px}
+.side ol{margin:12px 0 0;padding-left:20px}
+.side li{margin-bottom:6px}
+.side .sprig{position:absolute;right:12px;bottom:10px;width:120px;height:120px;opacity:.4;color:var(--on)}
+.main{padding:clamp(18px,3vw,34px);display:grid;gap:24px;align-content:start}
+.pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:8px;border-top:1px solid var(--line)}
+@media(max-width:820px){.stage{grid-template-columns:minmax(0,1fr)}.side{padding-bottom:26px}.side .sprig{display:none}}
+.tn{background:var(--tn);border:1px solid color-mix(in srgb,var(--sage) 35%,transparent);border-radius:18px;padding:2px 20px 8px;font-size:15px}
+.tn summary{cursor:pointer;font-weight:700;padding:12px 0;min-height:44px}
+.tn ul,.tn ol{padding-left:20px;margin:4px 0 12px}
+.tn li{margin-bottom:4px}
+.hide-notes .tn{display:none}
+.aims{margin-bottom:24px}
+</style>
+<main class="band">
+<div class="wrap">
+  <nav class="plan" id="plan" aria-label="Lesson stages">
+    <h2>Lesson plan</h2>
+    <ol class="toc" id="toc">
+      <li><button><span class="n">1</span>The mystery bag <span class="t">6 min</span></button></li>
+      <li><button><span class="n">2</span>Anna’s list <span class="t">6 min</span></button></li>
+      <li><button><span class="n">3</span>Find the rule <span class="t">12 min</span></button></li>
+      <li><button><span class="n">4</span>Apostrophe hunt <span class="t">7 min</span></button></li>
+      <li><button><span class="n">5</span>Whose is it? <span class="t">7 min</span></button></li>
+      <li><button><span class="n">6</span>Family riddles <span class="t">5 min</span></button></li>
+      <li><button><span class="n">7</span>Spin &amp; speak <span class="t">8 min</span></button></li>
+      <li><button><span class="n">8</span>The gift shop <span class="t">6 min</span></button></li>
+      <li><button><span class="n">9</span>Wrap-up <span class="t">3 min</span></button></li>
+    </ol>
+  </nav>
+  
+
+  <style>
+  .bag{display:block;width:100%;max-width:280px;margin:0 auto 14px}
+  .slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:14px}
+  .slot{min-height:122px;font-size:14px;line-height:1.3;gap:6px}
+  .slot .qm{font:italic 600 40px/1 "Playfair Display",Georgia,serif;color:#C49A87}
+  .slot.on{animation:pop .35s ease-out}
+  .answer{background:var(--wine);color:var(--on);border-radius:20px;padding:20px 22px;animation:pop .35s ease-out}
+  .main .answer h3{color:var(--on);font-size:30px}
+  .answer mark{background:rgba(255,255,255,.2)}
+  .stack{display:grid;gap:16px}
+  </style>
+  <section class="stage" data-key="lead-in" aria-labelledby="s1">
+    <div class="side">
+      <p class="meta">Stage 1 of 9 · 6 minutes</p>
+      <h2 id="s1">The mystery bag</h2>
+      <p>Somebody left this bag in our classroom. Let’s find out whose it is!</p>
+      <ol><li>Take the things out one by one.</li><li>What can you say about the owner?</li><li>Guess, then check.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="cols">
+        <div>
+          <svg class="bag" viewBox="0 0 240 190" aria-hidden="true">
+            <ellipse cx="120" cy="182" rx="92" ry="7" fill="#000" opacity=".12"/>
+            <path d="M74 78C74 22 166 22 166 78" fill="none" stroke="#4A1418" stroke-width="11" stroke-linecap="round"/>
+            <path d="M28 76h184l-15 96a12 12 0 0 1-12 10H55a12 12 0 0 1-12-10z" fill="#6B1E23"/>
+            <path d="M190 76h22l-15 96a12 12 0 0 1-12 10h-9z" fill="#561519"/>
+            <path d="M28 76h184v30q-92 30-184 0z" fill="#80292F"/>
+            <path d="M34 80h172" stroke="#A3474D" stroke-width="2" stroke-linecap="round"/>
+            <rect x="108" y="104" width="24" height="18" rx="4" fill="#D9A441"/>
+            <rect x="115" y="110" width="10" height="6" rx="2" fill="#B98326"/>
+          </svg>
+          <div class="slots" id="slots"></div>
+          <div class="row"><button class="btn" id="bagNext">Take something out</button><button class="btn ghost" id="bagReset">Start again</button></div>
+        </div>
+        <div class="stack">
+          <div class="panel">
+            <h3>Guess the owner</h3>
+            <ul><li>Is it a man’s or a woman’s bag?</li><li>How old is the owner?</li><li>What’s the owner’s job?</li><li>Has the owner got children? A pet?</li><li>Where is the owner going?</li></ul>
+            <p class="say">I think… · Maybe… · Probably…</p>
+            <button class="btn" id="bagReveal" hidden>Whose bag is it?</button>
+          </div>
+          <div class="answer" id="bagAns" hidden>
+            <h3>It’s <mark>Kate’s</mark> bag!</h3>
+            <p>Kate is 38 and she’s a vet, so she always has dog biscuits. The drawing is her son’s: his name is Mike. Kate and her husband are flying to Paris for New Year!</p>
+          </div>
+          <div class="panel">
+            <h3>Now you</h3>
+            <ul><li>What’s in your bag right now?</li><li>Is everything in it yours?</li><li>Have you got something that was your mum’s or your grandma’s?</li></ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="pager"><span></span><button class="btn" data-go="1">Next: Anna’s list →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .letter{background:var(--blush);border-radius:20px;padding:24px 26px}
+  .letter p{margin:0 0 10px}
+  .letter b{color:var(--head)}
+  .sign{font:italic 600 22px "Playfair Display",Georgia,serif;color:var(--head);text-align:right;margin:0}
+  .match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:10px}
+  .mcol{display:grid;gap:8px;align-content:start}
+  .gift{display:flex;align-items:center;gap:10px;padding:5px 12px 5px 6px}
+  .gift .ic{width:38px;height:38px;flex:none;background:#F8E5D8;border-radius:10px;padding:3px}
+  .hint{color:var(--btn);font-size:15px;margin:8px 0 0}
+  .hint:empty{display:none}
+  .done{background:var(--sage);color:var(--on);border-radius:16px;padding:14px 18px;margin-top:12px;animation:pop .35s ease-out}
+  </style>
+  <section class="stage sg" data-key="story" aria-labelledby="s2" hidden>
+    <div class="side">
+      <p class="meta">Stage 2 of 9 · 6 minutes</p>
+      <h2 id="s2">Anna’s New Year list</h2>
+      <p>Anna is writing her list of New Year presents. Who is on her list?</p>
+      <ol><li>Read the list.</li><li>Match each person to a present.</li><li>Answer the questions.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="cols">
+        <article class="letter">
+          <h3>My New Year list</h3>
+          <p>New Year is coming, and I’m writing my present list!</p>
+          <p><b>For Mum.</b> My mum’s favourite thing is perfume. She loves flowers, so I want to buy her a flower perfume.</p>
+          <p><b>For Dad.</b> Dad’s 60 this year! My dad’s hobby is fishing, and his hat is very old. A new hat, maybe?</p>
+          <p><b>For my brothers.</b> I have two brothers, Max and Leo. My brothers’ room is very small and their games are everywhere. A big box for their games!</p>
+          <p><b>For Grandma.</b> My grandma’s cat, Pushok, is her best friend. A toy for Pushok, of course!</p>
+          <p><b>For the kids.</b> My sister’s children are 4 and 6. The children’s favourite hobby is drawing, so… new pencils!</p>
+          <p><b>For me.</b> My best friend’s party is on 31st December. A new dress for me? Why not!</p>
+          <p class="sign">Anna</p>
+        </article>
+        <div class="stack">
+          <div>
+            <h3>Who gets what?</h3>
+            <p class="say">Choose a person, then their present.</p>
+            <div class="match"><div class="mcol" id="mWho"></div><div class="mcol" id="mWhat"></div></div>
+            <p class="hint" id="mHint" aria-live="polite"></p>
+            <div class="done" id="mDone" hidden>All matched! Which present is the best idea, in your opinion?</div>
+            <div class="row" style="margin-top:10px"><button class="btn ghost" id="mReset">Mix again</button></div>
+          </div>
+          <div class="panel">
+            <h3>Answer</h3>
+            <ul><li>Whose favourite thing is perfume?</li><li>Whose room is very small?</li><li>Whose best friend is Pushok?</li><li>Whose party is on 31st December?</li><li>What can Anna buy for her dad? Have you got a better idea?</li></ul>
+          </div>
+        </div>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Find the rule →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .disc{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:start}
+  @media(max-width:1060px){.disc{grid-template-columns:minmax(0,1fr)}}
+  .steps{display:grid;gap:14px}
+  .step{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;padding:18px;border:1px solid var(--line);border-radius:20px;background:var(--card);transition:opacity .3s}
+  .step.locked{opacity:.4}
+  .step.fin{background:color-mix(in srgb,var(--sage) 12%,var(--card))}
+  .sn{width:40px;height:40px;border-radius:50%;background:var(--btn);color:#FFF6EE;display:grid;place-items:center;font-weight:700}
+  .step.fin .sn{background:var(--sage)}
+  .ex{font-size:18px;line-height:1.6}
+  .q{font-weight:600}
+  .opts{display:flex;flex-wrap:wrap;gap:8px}
+  .fb{margin:12px 0 0;font-weight:500;animation:pop .35s ease-out}
+  .srow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px dashed var(--line)}
+  .sbtn{display:flex;gap:6px}
+  .sbtn .opt{padding:8px 14px;font-size:15px}
+  .rule{position:sticky;top:16px;background:var(--wine);color:var(--on);border-radius:22px;padding:24px}
+  .main .rule h3{color:var(--on)}
+  .rule ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+  .rule li{border-radius:14px;padding:10px 14px;background:rgba(255,255,255,.09)}
+  .rule li.locked{border:1.5px dashed rgba(251,241,230,.4);background:none;color:rgba(251,241,230,.75);font-size:14px}
+  .rule li.open{animation:pop .35s ease-out}
+  .rule li b,.rule li span{display:block}
+  .rule li span{font-size:15px;opacity:.92}
+  .sayit{margin:16px 0 0;padding-top:14px;border-top:1px solid rgba(251,241,230,.3);font-size:15px}
+  @media(max-width:1060px){.rule{position:static}}
+  </style>
+  <section class="stage" data-key="discover" aria-labelledby="s3" hidden>
+    <div class="side">
+      <p class="meta">Stage 3 of 9 · 12 minutes</p>
+      <h2 id="s3">Find the rule</h2>
+      <p>Be a detective. Look at Anna’s sentences and find the rule yourself.</p>
+      <ol><li>Read the example.</li><li>Answer the question.</li><li>Watch the rule grow.</li><li>Read the rule aloud.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="disc">
+        <div class="steps" id="steps"></div>
+        <aside class="rule" aria-live="polite">
+          <h3>Our rule</h3>
+          <ol id="rule"></ol>
+          <p class="sayit" id="ruleDone" hidden><b>Say it:</b> Kate’s /s/ · Anna’s /z/ · Alice’s /ɪz/. And brother’s = brothers’: they sound the same!</p>
+        </aside>
+      </div>
+      <div class="row"><button class="btn ghost" id="discReset">Start again</button></div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Apostrophe hunt →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .quiz{max-width:780px}
+  .qhead{display:flex;justify-content:space-between;gap:10px;font-weight:600;color:var(--soft);font-size:15px}
+  .dots{display:flex;gap:6px;margin:10px 0 20px}
+  .dots i{flex:1;height:6px;border-radius:3px;background:var(--line)}
+  .dots i.d{background:var(--sage)}
+  .dots i.c{background:var(--btn)}
+  #qSent{font:italic 500 clamp(24px,3vw,32px)/1.3 "Playfair Display",Georgia,serif;margin:0 0 18px}
+  .gap{display:inline-block;min-width:4ch;border-bottom:2px solid var(--head);color:var(--head);font-weight:600}
+  .now{background:var(--blush);border-radius:16px;padding:14px 18px;font-size:17px;margin:16px 0 12px;animation:pop .35s ease-out}
+  .big{font:italic 600 64px/1 "Playfair Display",Georgia,serif;color:var(--head);margin:6px 0 12px}
+  </style>
+  <section class="stage sg" data-key="practice" aria-labelledby="s4" hidden>
+    <div class="side">
+      <p class="meta">Stage 4 of 9 · 7 minutes</p>
+      <h2 id="s4">Apostrophe hunt</h2>
+      <p>Where does the apostrophe go? Win a star for every right answer.</p>
+      <ol><li>Choose the right form.</li><li>Read the full sentence aloud.</li><li>Answer the “Now you” question.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="quiz">
+        <div id="qBody">
+          <div class="qhead"><span id="qNum"></span><span id="qScore"></span></div>
+          <div class="dots" id="qDots"></div>
+          <p id="qSent"></p>
+          <div class="opts" id="qOpts"></div>
+          <p class="now" id="qNow" hidden><b>Now you:</b> <span></span></p>
+          <button class="btn" id="qNext" hidden>Next sentence →</button>
+        </div>
+        <div id="qEnd" hidden>
+          <h3>Your score</h3>
+          <p class="big" id="qEndScore"></p>
+          <p>Now say three sentences about your family with ’s or s’.</p>
+          <button class="btn ghost" id="qAgain">Play again</button>
+        </div>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Whose is it? →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .memBoard{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  @media(max-width:720px){.memBoard{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .own{display:grid;gap:8px;background:var(--blush);border-radius:20px;padding:12px}
+  .who{margin:2px 0;font:italic 600 21px/1.1 "Playfair Display",Georgia,serif;color:var(--head);text-align:center}
+  .own .tile{position:relative;min-height:106px;font-size:14px;gap:4px}
+  .memBoard.hid .tile>*{visibility:hidden}
+  .memBoard.hid .tile::after{content:"?";position:absolute;inset:0;display:grid;place-items:center;font:italic 600 40px/1 "Playfair Display",Georgia,serif;color:#C49A87}
+  #memLeft{font:italic 600 30px/1 "Playfair Display",Georgia,serif;color:var(--head);min-width:3ch}
+  .memPlay{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;align-items:center;border:1px solid var(--line);border-radius:22px;padding:20px}
+  @media(max-width:600px){.memPlay{grid-template-columns:minmax(0,1fr)}}
+  .bigtile{min-height:180px;font-size:17px;font-weight:600;gap:6px}
+  .bigtile .ic{width:96px;height:96px}
+  .ask{font:italic 600 32px/1.1 "Playfair Display",Georgia,serif;color:var(--head);margin:0 0 8px}
+  .ans{font-size:22px;font-weight:600;margin:10px 0;animation:pop .35s ease-out}
+  .pron{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:10px 0 12px}
+  .pron span{background:var(--card);border-radius:10px;padding:6px 10px;font-size:15px;text-align:center}
+  </style>
+  <section class="stage" data-key="whose" aria-labelledby="s5" hidden>
+    <div class="side">
+      <p class="meta">Stage 5 of 9 · 7 minutes</p>
+      <h2 id="s5">Whose is it?</h2>
+      <p>A memory game. Look at everybody’s things for 30 seconds. Then the things disappear!</p>
+      <ol><li>Look and remember.</li><li>Say whose each thing is: “It’s Tom’s guitar.”</li><li>Show your things on camera.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="memBoard" id="memBoard"></div>
+      <div class="row"><button class="btn" id="memTimer">Start 30 seconds</button><span id="memLeft" aria-live="polite"></span><button class="btn ghost" id="memHide">Hide and play</button></div>
+      <div class="memPlay" id="memPlay" hidden>
+        <div class="tile bigtile" id="memItem"></div>
+        <div id="memRun">
+          <p class="ask" id="memAsk"></p>
+          <p class="say">It’s …’s … · They’re …’s … · I think it’s…</p>
+          <p class="ans" id="memAns" hidden></p>
+          <div class="row"><button class="btn" id="memShow">Show answer</button><button class="btn" id="memRight" hidden>Correct</button><button class="btn ghost" id="memWrong" hidden>Not quite</button></div>
+          <p class="small" id="memCount" style="margin-top:10px"></p>
+        </div>
+        <div id="memEnd" hidden>
+          <h3>Your score</h3>
+          <p class="big" id="memFinal"></p>
+          <button class="btn ghost" id="memAgain">Shuffle and play again</button>
+        </div>
+      </div>
+      <div class="cols">
+        <div class="panel">
+          <h3>Bonus: mine, yours…</h3>
+          <p>Whose phone is it? It’s <mark>my</mark> phone. = It’s <mark>mine</mark>.</p>
+          <div class="pron"><span>my → mine</span><span>your → yours</span><span>his → his</span><span>her → hers</span><span>our → ours</span><span>their → theirs</span></div>
+          <p class="say">Is this your pen? No, it isn’t mine. It’s my husband’s / my daughter’s / Kate’s.</p>
+        </div>
+        <div class="panel">
+          <h3>Room tour</h3>
+          <ul><li>Find three things in your room and show them on camera.</li><li>Say whose they are: “This mug is my son’s.” “This book is mine.”</li><li>Then ask your teacher: “Whose is that?”</li></ul>
+        </div>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Family riddles →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .rid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+  @media(max-width:900px){.rid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  .flip{position:relative;height:150px;border:0;background:none;padding:0;perspective:900px}
+  .flip span{position:absolute;inset:0;display:grid;place-items:center;padding:14px;border-radius:18px;text-align:center;-webkit-backface-visibility:hidden;backface-visibility:hidden;transition:transform .5s}
+  .flip .f{background:var(--blush);color:var(--ink);font-weight:600}
+  .flip .b{background:var(--wine);color:var(--on);transform:rotateY(180deg);font:italic 600 clamp(20px,2.2vw,26px)/1.1 "Playfair Display",Georgia,serif}
+  .flip:nth-child(even) .b{background:var(--sage)}
+  .flip.on .f{transform:rotateY(-180deg)}
+  .flip.on .b{transform:rotateY(0)}
+  </style>
+  <section class="stage sg" data-key="family" aria-labelledby="s6" hidden>
+    <div class="side">
+      <p class="meta">Stage 6 of 9 · 5 minutes</p>
+      <h2 id="s6">Family riddles</h2>
+      <p>Guess the family word, then click the card to check.</p>
+      <ol><li>Read the riddle.</li><li>Guess aloud.</li><li>Make two riddles for your teacher!</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="rid" id="rid"></div>
+      <div class="panel">
+        <h3>Your turn</h3>
+        <p>Make two riddles about your own family. Your teacher guesses!</p>
+        <p class="say">My mum’s brother is my… · My sister’s husband is my… · My cousin’s name is…</p>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Spin &amp; speak →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .wgrid{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:30px;align-items:center}
+  @media(max-width:860px){.wgrid{grid-template-columns:minmax(0,1fr)}}
+  .wheelBox{position:relative;width:min(100%,340px);aspect-ratio:1;margin:0 auto}
+  #wheel{display:block;width:100%;height:100%;transition:transform 3.4s cubic-bezier(.15,.7,.2,1)}
+  .pointer{position:absolute;left:50%;top:-8px;transform:translateX(-50%);width:0;height:0;border-left:15px solid transparent;border-right:15px solid transparent;border-top:28px solid var(--head);z-index:2}
+  .hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:86px;height:86px;padding:0;box-shadow:0 0 0 6px #FFF8F0}
+  .wq{background:var(--blush);border-radius:24px;padding:28px;min-height:250px;display:grid;align-content:center;gap:14px;transition:opacity .3s}
+  .wq.wait{opacity:.35}
+  .wq .num{width:48px;height:48px;border-radius:50%;background:var(--btn);color:#FFF6EE;display:grid;place-items:center;font-weight:700;font-size:18px}
+  .wq .qt{font:italic 600 clamp(24px,2.8vw,32px)/1.2 "Playfair Display",Georgia,serif;margin:0}
+  </style>
+  <section class="stage" data-key="wheel" aria-labelledby="s7" hidden>
+    <div class="side">
+      <p class="meta">Stage 7 of 9 · 8 minutes</p>
+      <h2 id="s7">Spin &amp; speak</h2>
+      <p>Spin the wheel and talk about your people and your things.</p>
+      <ol><li>Spin.</li><li>Answer in three or more sentences.</li><li>Ask your teacher the same question.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="wgrid">
+        <div class="wheelBox"><div class="pointer"></div><svg id="wheel" viewBox="0 0 300 300" aria-hidden="true"></svg><button class="btn hub" id="spin">Spin</button></div>
+        <div class="wq" id="wq" aria-live="polite">
+          <span class="num" id="wqN">?</span>
+          <p class="qt" id="wqT">Spin the wheel to get your first question.</p>
+          <p class="small" id="wqLeft">12 questions on the wheel</p>
+        </div>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: The gift shop →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .glist{display:grid;gap:8px}
+  .gh,.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .gh span{font-size:14px;font-weight:600;color:var(--soft)}
+  input,textarea{font:inherit;font-size:16px;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:10px 12px;min-height:44px;width:100%}
+  input:focus,textarea:focus{border-color:var(--head);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--head) 22%,transparent)}
+  @media(max-width:600px){.gh{display:none}.gr{grid-template-columns:minmax(0,1fr);padding-bottom:10px;border-bottom:1px dashed var(--line)}}
+  .frames{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .frames span{background:var(--blush);border-radius:999px;padding:8px 14px;font-size:15px}
+  .shopTitle{background:var(--wine);color:var(--on);border-radius:20px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 16px}
+  .main .shopTitle h3{color:var(--on);margin:0}
+  .shop{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:12px}
+  .sec{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px}
+  .sec h4{font-style:italic;font-size:21px;color:var(--head);margin:0 0 8px}
+  .item{display:flex;align-items:center;gap:10px;padding:5px 0;font-size:15px}
+  .item .ic{width:40px;height:40px;flex:none;background:#F8E5D8;border-radius:10px;padding:4px}
+  .item b{margin-left:auto;white-space:nowrap}
+  .roles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media(max-width:720px){.roles{grid-template-columns:minmax(0,1fr)}}
+  .role{border-radius:20px;padding:18px 20px;color:var(--on);background:var(--sage)}
+  .role.b{background:var(--wine)}
+  .role h4{font-style:italic;font-size:22px;margin:0 0 8px}
+  .role ul{margin:0;padding-left:18px}
+  </style>
+  <section class="stage sg" data-key="gift-shop" aria-labelledby="s8" hidden>
+    <div class="side">
+      <p class="meta">Stage 8 of 9 · 6 minutes</p>
+      <h2 id="s8">The little gift shop</h2>
+      <p>Your turn to make a New Year list, like Anna. Then go shopping!</p>
+      <ol><li>Write two or three people and present ideas.</li><li>Tell your teacher about them.</li><li>Buy the presents in the shop.</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div>
+        <h3>My New Year list</h3>
+        <div class="glist">
+          <div class="gh"><span>Who is it for?</span><span>What do they love?</span><span>Present idea</span></div>
+          <div class="gr"><input id="g1a" data-save aria-label="Person 1: who is it for?" placeholder="my sister"><input id="g1b" data-save aria-label="Person 1: what do they love?" placeholder="green tea, her cat"><input id="g1c" data-save aria-label="Person 1: present idea" placeholder="a cat mug"></div>
+          <div class="gr"><input id="g2a" data-save aria-label="Person 2: who is it for?" placeholder="my friend’s daughter"><input id="g2b" data-save aria-label="Person 2: what do they love?" placeholder="drawing"><input id="g2c" data-save aria-label="Person 2: present idea" placeholder="new pencils"></div>
+          <div class="gr"><input id="g3a" data-save aria-label="Person 3: who is it for?" placeholder="my parents"><input id="g3b" data-save aria-label="Person 3: what do they love?" placeholder="their garden"><input id="g3c" data-save aria-label="Person 3: present idea" placeholder="flower seeds"></div>
+        </div>
+        <div class="frames"><span>My …’s favourite … is …</span><span>My parents’ home is…</span><span>It’s for my friend’s daughter.</span><span>So I want to buy him / her / them…</span></div>
+      </div>
+      <div>
+        <div class="shopTitle"><h3>The little gift shop</h3><span>Open every day until 31st December</span></div>
+        <div class="shop" id="shop"></div>
+        <p class="small" style="margin-top:8px">Shop items and prices are made up for the role-play.</p>
+      </div>
+      <div class="roles">
+        <div class="role"><h4>Customer</h4><ul><li>Buy presents for two or three people on your list.</li><li>Tell the assistant about them: “It’s for my sister’s birthday. Her favourite colour is green.”</li><li>Ask: How much is it? Have you got…?</li></ul></div>
+        <div class="role b"><h4>Shop assistant</h4><ul><li>Can I help you? Who is it for?</li><li>What’s your sister’s favourite…?</li><li>How old is your friend’s daughter?</li><li>That’s 3 700 roubles, please.</li></ul></div>
+      </div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="1">Next: Wrap-up →</button></div>
+    </div>
+  </section>
+
+  <style>
+  .checks{display:grid;gap:8px}
+  .checks label{display:flex;gap:12px;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--line);border-radius:14px;background:var(--card);cursor:pointer}
+  .checks input{width:22px;height:22px;min-height:0;padding:0;accent-color:#646F4B;flex:none}
+  .board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  @media(max-width:720px){.board{grid-template-columns:minmax(0,1fr)}}
+  .board label{display:grid;gap:6px;font-weight:600}
+  textarea{min-height:150px;resize:vertical;line-height:1.5;font-weight:400}
+  .thanks{background:var(--wine);color:var(--on);border-radius:22px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .main .thanks h3{font-size:clamp(34px,4vw,48px);color:var(--on);margin:0}
+  </style>
+  <section class="stage" data-key="wrap-up" aria-labelledby="s9" hidden>
+    <div class="side">
+      <p class="meta">Stage 9 of 9 · 3 minutes</p>
+      <h2 id="s9">Wrap-up</h2>
+      <p>What can you do now? Let’s look at your sentences from today.</p>
+      <ol><li>Tick what you can do.</li><li>Look at the board and fix the mistakes.</li><li>Homework!</li></ol>
+      <svg class="sprig" aria-hidden="true"><use href="#sprig"/></svg>
+    </div>
+    <div class="main">
+      <div class="cols">
+        <div>
+          <h3>Today I can…</h3>
+          <div class="checks">
+            <label><input type="checkbox" id="c1" data-save>say who things belong to: Kate’s bag</label>
+            <label><input type="checkbox" id="c2" data-save>use s’ for many people: my parents’ flat</label>
+            <label><input type="checkbox" id="c3" data-save>say children’s, women’s, men’s</label>
+            <label><input type="checkbox" id="c4" data-save>ask “Whose…?” and answer</label>
+            <label><input type="checkbox" id="c5" data-save>hear when ’s means “is”: Dad’s 60</label>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>Homework</h3>
+          <ol><li>Write your New Year list: five people, five presents. Use ’s or s’ in every line.</li><li>Send a one-minute voice message: “My family’s favourite things”.</li></ol>
+        </div>
+      </div>
+      <div>
+        <h3>Our board</h3>
+        <div class="board">
+          <label for="bGood">Great sentences<textarea id="bGood" data-save placeholder="My best friend’s name is…"></textarea></label>
+          <label for="bFix">Let’s fix<textarea id="bFix" data-save placeholder="the car of my dad → my dad’s car"></textarea></label>
+        </div>
+        <div class="row" style="margin-top:10px"><button class="btn ghost" id="clearAll">Clear the list, board and ticks</button></div>
+      </div>
+      <div class="thanks"><h3>Thank you, Natasha!</h3><span>See you next lesson</span></div>
+      
+      <div class="pager"><button class="btn ghost" data-go="-1">← Back</button><button class="btn" data-go="-8">Back to the start ↺</button></div>
+    </div>
+  </section>
+</div>
+</main>
+
+<script>
+{
+const $=(s,r=document)=>r.querySelector(s);
+const $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const nope=el=>{el.classList.remove('no');void el.offsetWidth;el.classList.add('no')};
+const IC={
+perfume:'<rect class="w" x="24" y="5" width="16" height="11" rx="3"/><rect class="g" x="27" y="15" width="10" height="10" rx="2"/><rect class="p" x="13" y="24" width="38" height="35" rx="10"/><rect class="k" x="20" y="33" width="24" height="15" rx="3"/><circle class="c" cx="32" cy="40.5" r="3.5"/>',
+bone:'<g class="g" transform="rotate(-25 32 32)"><rect x="16" y="27" width="32" height="10" rx="4"/><circle cx="15" cy="26" r="6.5"/><circle cx="15" cy="38" r="6.5"/><circle cx="49" cy="26" r="6.5"/><circle cx="49" cy="38" r="6.5"/></g>',
+ticket:'<rect class="s" x="4" y="17" width="56" height="30" rx="4"/><rect class="k" x="10" y="23" width="32" height="18" rx="2"/><path d="M49 19v26" fill="none" stroke="#FFF8F0" stroke-width="2" stroke-dasharray="3 4"/><text x="26" y="35.5" text-anchor="middle" font-size="8.5" font-weight="700" font-family="Montserrat,sans-serif" fill="#3B1517">PARIS</text>',
+drawing:'<rect x="10" y="6" width="44" height="52" rx="3" fill="#FFF8F0" stroke="#E2C6B5" stroke-width="2"/><circle class="g" cx="22" cy="18" r="6"/><path class="c" d="M32 50C19 41 17 35 21 30c3-4 9-3 11 2 2-5 8-6 11-2 4 5 2 11-11 20z"/>',
+glasses:'<g class="ow"><circle cx="19" cy="34" r="11"/><circle cx="45" cy="34" r="11"/><path d="M30 33q2-3 4 0M8 31L4 24M56 31l4-7"/></g>',
+keys:'<circle class="g" cx="18" cy="32" r="12"/><circle class="k" cx="18" cy="32" r="4.5"/><rect class="g" x="27" y="29" width="31" height="6" rx="2"/><rect class="g" x="49" y="34" width="4" height="9" rx="1"/><rect class="g" x="40" y="34" width="4" height="6" rx="1"/>',
+camera:'<rect class="w" x="20" y="13" width="14" height="9" rx="2"/><rect class="w" x="7" y="19" width="50" height="34" rx="7"/><circle class="k" cx="32" cy="36" r="12"/><circle class="s" cx="32" cy="36" r="7.5"/><circle class="c" cx="49" cy="26" r="2.8"/>',
+scarf:'<rect class="c" x="14" y="10" width="36" height="13" rx="6.5"/><rect class="c" x="33" y="18" width="12" height="36" rx="3"/><rect class="k" x="33" y="29" width="12" height="3"/><rect class="k" x="33" y="38" width="12" height="3"/><path d="M35 55v5M39 55v5M43 55v5" fill="none" stroke="#E0574F" stroke-width="2.5" stroke-linecap="round"/>',
+guitar:'<rect class="d" x="29.5" y="6" width="5" height="30"/><rect class="w" x="27" y="2" width="10" height="8" rx="2"/><circle class="g" cx="32" cy="38" r="11"/><circle class="g" cx="32" cy="49" r="13"/><circle class="d" cx="32" cy="41" r="4"/><rect class="d" x="26" y="51" width="12" height="3" rx="1"/>',
+headphones:'<path class="ow" d="M14 40V31a18 18 0 0 1 36 0v9" style="stroke-width:5"/><rect class="c" x="8" y="34" width="13" height="20" rx="5"/><rect class="c" x="43" y="34" width="13" height="20" rx="5"/>',
+football:'<circle cx="32" cy="32" r="23" fill="#FFF8F0" stroke="#3B1517" stroke-width="3"/><path class="d" d="M32 23l8 6-3 9h-10l-3-9z"/><path class="o" d="M32 23V10M40 29l11-5M37 38l7 10M27 38l-7 10M24 29l-11-5"/>',
+skateboard:'<rect class="s" x="5" y="26" width="54" height="9" rx="4.5"/><rect class="d" x="14" y="35" width="8" height="3"/><rect class="d" x="42" y="35" width="8" height="3"/><circle class="c" cx="18" cy="42" r="5.5"/><circle class="c" cx="46" cy="42" r="5.5"/>',
+teapot:'<path class="s" d="M15 37L4 27l3-3 13 9z"/><path d="M46 30c11 0 11 17 0 17" fill="none" stroke="#6E7A55" stroke-width="5"/><ellipse class="s" cx="31" cy="39" rx="18" ry="15"/><rect class="w" x="22" y="21" width="18" height="5" rx="2"/><circle class="w" cx="31" cy="19" r="3.5"/><circle class="p" cx="31" cy="40" r="5"/>',
+hat:'<path class="s" d="M17 37q2-21 15-21t15 21z"/><ellipse class="s" cx="32" cy="39" rx="27" ry="8"/><rect class="g" x="18" y="30" width="28" height="5"/>',
+box:'<rect class="w" x="12" y="28" width="40" height="28" rx="2"/><rect class="w" x="8" y="20" width="48" height="10" rx="2"/><rect class="g" x="29" y="20" width="6" height="36"/><path class="g" d="M32 20c-7-11-17-7-11-1zM32 20c7-11 17-7 11-1z"/>',
+yarn:'<path d="M44 46q10 6 14 14" fill="none" stroke="#E0574F" stroke-width="3" stroke-linecap="round"/><circle class="c" cx="29" cy="32" r="19"/><path d="M14 24q14 5 27-9M11 35q19 0 33-15M16 47q17-6 29-21" fill="none" stroke="#FFF8F0" stroke-width="2.5" stroke-linecap="round"/>',
+pencils:'<rect class="c" x="13" y="12" width="9" height="36"/><path class="g" d="M13 48h9l-4.5 10z"/><rect class="s" x="27.5" y="8" width="9" height="40"/><path class="g" d="M27.5 48h9L32 58z"/><rect class="w" x="42" y="14" width="9" height="34"/><path class="g" d="M42 48h9l-4.5 10z"/>',
+dress:'<path class="c" d="M25 7h14l-2 13 13 37H14l13-37z"/><rect class="w" x="26" y="19" width="12" height="4"/>'
+};
+const ico=k=>`<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${IC[k]}</svg>`;
+
+let store={};
+try{store=JSON.parse(localStorage.getItem('possessives-natasha')||'{}')||{}}catch(e){store={}}
+const save=()=>{try{localStorage.setItem('possessives-natasha',JSON.stringify(store))}catch(e){}};
+
+{ /* flowers on the cover */
+  let seed=11;const r=()=>(seed=seed*16807%2147483647)/2147483647;
+  const L=['#3D4A2B','#55653A','#6B7C48','#2F3A22'],F=['#E8705F','#F08E7A','#F4B1A0','#DD5A4C','#F6E0CF'];
+  let h='';
+  for(let k=0;k<120;k++){const x=r()*1200,y=r()*420,a=r()*180,s=20+r()*34;h+=`<ellipse cx="${x.toFixed(0)}" cy="${y.toFixed(0)}" rx="${s.toFixed(0)}" ry="${(s*.42).toFixed(0)}" fill="${L[k%4]}" transform="rotate(${a.toFixed(0)} ${x.toFixed(0)} ${y.toFixed(0)})"/>`}
+  for(let k=0;k<75;k++){const x=r()*1200,y=r()*420,s=7+r()*14,t=r()*90;let p='';for(let j=0;j<4;j++){const an=(t+j*90)*Math.PI/180;p+=`<circle cx="${(x+Math.cos(an)*s*.6).toFixed(1)}" cy="${(y+Math.sin(an)*s*.6).toFixed(1)}" r="${(s*.62).toFixed(1)}"/>`}h+=`<g fill="${F[k%5]}">${p}</g><circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(s*.24).toFixed(1)}" fill="#EDC35A"/>`}
+  $('#flora').innerHTML=h;
+}
+
+/* stages */
+const stages=$$('.stage'),keys=stages.map(s=>s.dataset.key),chips=$$('#toc button');
+let cur=0;
+const show=(i,scroll)=>{cur=i;stages.forEach((s,k)=>{s.hidden=k!==i});chips.forEach((c,k)=>c.setAttribute('aria-current',k===i?'step':'false'));const toc=$('#toc'),li=chips[i].parentElement;if(toc.scrollWidth>toc.clientWidth)toc.scrollTo({left:li.offsetLeft-16,behavior:RM?'auto':'smooth'});if(scroll)$('#plan').scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})};
+const fromHash=()=>{const i=keys.indexOf(location.hash.slice(1));return i<0?0:i};
+const go=i=>{i=Math.max(0,Math.min(stages.length-1,i));if(keys[i]===location.hash.slice(1))show(i,true);else location.hash=keys[i]};
+addEventListener('hashchange',()=>show(fromHash(),true));
+chips.forEach((c,k)=>{c.onclick=()=>go(k)});
+$$('[data-go]').forEach(b=>{b.onclick=()=>go(cur+Number(b.dataset.go))});
+document.addEventListener('keydown',e=>{if(e.target.closest('input,textarea'))return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+
+
+{ /* 1 mystery bag */
+  const BAG=[['perfume','a bottle of perfume'],['bone','dog biscuits'],['ticket','a plane ticket to Paris'],['drawing','a child’s drawing: “I love you, Mummy!”'],['glasses','reading glasses'],['keys','car keys']];
+  const slots=$('#slots'),nx=$('#bagNext');let n=0;
+  const reset=()=>{n=0;slots.innerHTML=BAG.map(()=>'<div class="slot tile"><span class="qm">?</span></div>').join('');nx.disabled=false;nx.textContent='Take something out';$('#bagReveal').hidden=true;$('#bagAns').hidden=true};
+  nx.onclick=()=>{if(n>=BAG.length)return;const [k,t]=BAG[n],s=slots.children[n];s.innerHTML=ico(k)+`<span>${t}</span>`;s.classList.add('on');n++;if(n===BAG.length){nx.disabled=true;nx.textContent='The bag is empty';$('#bagReveal').hidden=false}};
+  $('#bagReveal').onclick=()=>{$('#bagAns').hidden=false};
+  $('#bagReset').onclick=reset;reset();
+}
+
+{ /* 2 matching */
+  const P=[['Mum','perfume','flower perfume'],['Dad','hat','a new hat'],['Max and Leo','box','a big box'],['Grandma’s cat','yarn','a cat toy'],['the kids','pencils','new pencils'],['Anna','dress','a new dress']];
+  const who=$('#mWho'),what=$('#mWhat'),hint=$('#mHint');let sel=null,done=0;
+  const build=()=>{sel=null;done=0;hint.textContent='';who.innerHTML=P.map((p,i)=>`<button class="opt" data-i="${i}">${p[0]}</button>`).join('');what.innerHTML=shuffle(P.map((p,i)=>[p,i])).map(([p,i])=>`<button class="opt gift" data-i="${i}">${ico(p[1])}<span>${p[2]}</span></button>`).join('');$('#mDone').hidden=true};
+  who.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;$$('button',who).forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b;hint.textContent=''};
+  what.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
+    if(!sel){nope(b);hint.textContent='First choose a person on the left.';return}
+    if(b.dataset.i===sel.dataset.i){[b,sel].forEach(x=>{x.classList.remove('sel');x.classList.add('ok');x.disabled=true});sel=null;done++;hint.textContent='';if(done===P.length)$('#mDone').hidden=false}
+    else{nope(b);hint.textContent='Not this one. Read the list again!'}};
+  $('#mReset').onclick=build;build();
+}
+
+{ /* 3 guided discovery */
+  const ST=[
+    {ex:'<mark>My mum’s</mark> favourite thing is perfume.',q:'What does <b>’s</b> show here?',o:[['The favourite thing belongs to Mum',1],['There are two mums',0,'Look: mum + ’s. Is it about one mum or two?'],['It’s short for “mum is”',0,'What comes after mum’s? A noun: favourite thing. So it isn’t “is”.']],fb:'Yes! person + <b>’s</b> + thing: the thing belongs to this person.',r:0},
+    {ex:'A: <mark>Dad’s</mark> 60 this year!<br>B: My <mark>dad’s</mark> hobby is fishing.',q:'In which sentence does <b>’s</b> mean <b>is</b>?',o:[['A',1],['B',0,'In B, after dad’s comes a noun: hobby. Whose hobby is it?'],['A and B',0,'Look at the word after ’s in each sentence.']],fb:'Right: Dad’s 60 = Dad <b>is</b> 60. In B it’s his hobby.',r:1},
+    {sort:[['Grandma’s cat is old.',1],['Grandma’s at home.',0],['My sister’s a teacher.',0],['My sister’s car is red.',1],['Max’s tired.',0],['Max’s room is small.',1]],q:'Your turn: does <b>’s</b> mean <b>is</b>, or does something <b>belong</b> to someone?',fb:'Great! A noun after ’s: it belongs. An adjective, a place or a/an after ’s: it means is.',r:2},
+    {ex:'My <mark>sister’s</mark> children are 4 and 6.<br>My <mark>brothers’</mark> room is very small.',q:'Look at the apostrophe ( ’ ). How many sisters and brothers has Anna got?',o:[['1 brother and 2 sisters',0,'sister’s: is the apostrophe before or after the s?'],['2 brothers and 1 sister',1],['2 brothers and 2 sisters',0,'sister’s: the apostrophe is before the s. One sister or two?']],fb:'Yes! sister’s = one sister. brothers’ = two or more brothers: brothers + ’.',r:3},
+    {ex:'The <mark>children’s</mark> favourite hobby is drawing.',q:'Children means many kids. So why is it <b>children’s</b>, not <b>childrens’</b>?',o:[['Because there is only one child',0,'Children = many kids. One kid = a child.'],['Because children has no -s at the end',1],['It’s a mistake',0,'No mistake here! Look at the last letter of children.']],fb:'Exactly! Plurals without -s take ’s: children’s, women’s, men’s, people’s. Like in a perfume shop: women’s perfume, men’s perfume!',r:4},
+    {ex:'<mark>Whose</mark> hat is this? It’s <mark>Dad’s</mark>.',q:'Which word asks about the owner?',o:[['Who’s',0,'Who’s = who is. Does this question need “is” twice?'],['Whose',1],['Who',0,'Who asks about a person. We want the owner of the hat.']],fb:'Yes! <b>Whose…?</b> asks about the owner. Careful: whose and who’s sound the same!',r:5}
+  ];
+  const RU=['<b>one person + ’s</b><span>my mum’s perfume, Kate’s bag</span>','<b>’s can also mean is</b><span>Dad’s 60. = Dad is 60.</span>','<b>look at the next word</b><span>Max’s room (belongs) · Max’s tired (is)</span>','<b>many people with -s + ’</b><span>my brothers’ room, my parents’ flat</span>','<b>plural without -s + ’s</b><span>children’s, women’s, men’s, people’s</span>','<b>Whose…? asks about the owner</b><span>Whose hat is it? It’s Dad’s.</span>'];
+  const box=$('#steps'),rule=$('#rule');let solved=0;
+  const build=()=>{solved=0;$('#ruleDone').hidden=true;
+    box.innerHTML=ST.map((s,i)=>`<article class="step${i?' locked':''}" data-i="${i}"><div class="sn">${i+1}</div><div>${s.ex?`<p class="ex">${s.ex}</p>`:''}<p class="q">${s.q}</p>${s.sort?`<div>${s.sort.map((x,j)=>`<div class="srow" data-j="${j}"><span>${x[0]}</span><span class="sbtn"><button class="opt" data-v="0">= is</button><button class="opt" data-v="1">belongs</button></span></div>`).join('')}</div>`:`<div class="opts">${s.o.map((o,j)=>`<button class="opt" data-j="${j}">${o[0]}</button>`).join('')}</div>`}<p class="hint" aria-live="polite"></p><p class="fb" hidden>${s.fb}</p></div></article>`).join('');
+    rule.innerHTML=RU.map((_,i)=>`<li class="locked">Step ${i+1}: answer to open this line</li>`).join('')};
+  const solve=i=>{const a=box.children[i];a.classList.add('fin');$('.fb',a).hidden=false;$('.hint',a).textContent='';const li=rule.children[ST[i].r];li.className='open';li.innerHTML=RU[ST[i].r];const nx=box.children[i+1];if(nx)nx.classList.remove('locked');solved++;if(solved===ST.length)$('#ruleDone').hidden=false};
+  box.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.closest('.step');if(a.classList.contains('locked')||a.classList.contains('fin'))return;const i=Number(a.dataset.i),s=ST[i],hint=$('.hint',a);
+    if(s.sort){const row=b.closest('.srow'),x=s.sort[Number(row.dataset.j)];
+      if(Number(b.dataset.v)===x[1]){$$('button',row).forEach(y=>{y.disabled=true});b.classList.add('ok');row.classList.add('ok');hint.textContent='';if(!$$('.srow:not(.ok)',a).length)solve(i)}
+      else{nope(b);hint.textContent='Look at the word after ’s. Is it a noun?'}return}
+    const o=s.o[Number(b.dataset.j)];
+    if(o[1]){b.classList.add('ok');$$('button',a).forEach(y=>{y.disabled=true});solve(i)}else{nope(b);hint.textContent=o[2]}};
+  $('#discReset').onclick=build;build();
+}
+
+{ /* 4 practice quiz */
+  const Q=[
+    ['This is ___ car.',['my dad’s','my dads','my dads’'],0,'Has your dad got a car? What is it like?'],
+    ['My ___ flat is in the city centre.',['parent’s','parents’','parents'],1,'Where is your parents’ home? Is it a flat or a house?'],
+    ['The ___ toys are everywhere!',['childrens’','children’s','childs’'],1,'Do you know any children? What are their favourite toys?'],
+    ['Where’s ___ phone?',['Natasha’s','Natashas','Natashas’'],0,'Where’s your phone right now?'],
+    ['This shop sells ___ clothes.',['womens','women’s','womens’'],1,'Where do you usually buy clothes?'],
+    ['My ___ names are Max and Leo.',['brother’s','brothers’','brothers'],1,'Have you got brothers or sisters? What are their names?'],
+    ['___ bag is this? It’s Kate’s.',['Who’s','Whose','Who'],1,'Whose things are on your table right now?'],
+    ['My ___ name is Pushok.',['cat’s','cats’','cats'],0,'Have you got a pet? What’s your pet’s name? Or your friend’s pet?'],
+    ['My best ___ birthday is in May.',['friend’s','friends’','friends'],0,'When is your best friend’s birthday?'],
+    ['All the teachers have lunch in the ___ room.',['teacher’s','teachers’','teachers'],1,'Where do you have lunch on a work day?']
+  ];
+  let qi=0,sc=0;
+  const draw=()=>{const end=qi>=Q.length;$('#qBody').hidden=end;$('#qEnd').hidden=!end;
+    if(end){$('#qEndScore').textContent=`${sc} / ${Q.length}`;return}
+    const q=Q[qi];$('#qNum').textContent=`Sentence ${qi+1} of ${Q.length}`;$('#qScore').textContent=`★ ${sc}`;
+    $('#qDots').innerHTML=Q.map((_,k)=>`<i class="${k<qi?'d':k===qi?'c':''}"></i>`).join('');
+    $('#qSent').innerHTML=q[0].replace('___','<span class="gap">&nbsp;</span>');
+    $('#qOpts').innerHTML=q[1].map((o,k)=>`<button class="opt" data-k="${k}">${o}</button>`).join('');
+    $('#qNow').hidden=true;$('#qNext').hidden=true};
+  $('#qOpts').onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const q=Q[qi],k=Number(b.dataset.k);
+    $$('#qOpts button').forEach(x=>{x.disabled=true});
+    if(k===q[2]){b.classList.add('ok');sc++}else{b.classList.add('bad');$('#qOpts').children[q[2]].classList.add('ok')}
+    $('#qSent .gap').textContent=q[1][q[2]];$('#qScore').textContent=`★ ${sc}`;$('#qNow span').textContent=q[3];$('#qNow').hidden=false;$('#qNext').hidden=false;$('#qNext').focus()};
+  $('#qNext').onclick=()=>{qi++;draw()};
+  $('#qAgain').onclick=()=>{qi=0;sc=0;draw()};
+  draw();
+}
+
+{ /* 5 whose memory game */
+  const O=[{n:'Kate',p:'Kate’s',it:[['camera','camera',0],['scarf','scarf',0]]},{n:'Tom',p:'Tom’s',it:[['guitar','guitar',0],['headphones','headphones',1]]},{n:'Grandma',p:'Grandma’s',it:[['glasses','glasses',1],['teapot','teapot',0]]},{n:'the twins',p:'the twins’',it:[['football','football',0],['skateboard','skateboard',0]]}];
+  const board=$('#memBoard'),hideBtn=$('#memHide'),left=$('#memLeft');
+  board.innerHTML=O.map(o=>`<div class="own"><p class="who">${o.n}</p>${o.it.map(x=>`<div class="tile">${ico(x[0])}<span>${x[1]}</span></div>`).join('')}</div>`).join('');
+  let deck=[],di=0,ms=0,timer=null;
+  const card=()=>{const end=di>=deck.length;$('#memRun').hidden=end;$('#memEnd').hidden=!end;
+    if(end){$('#memFinal').textContent=`${ms} / ${deck.length}`;$('#memItem').innerHTML='<span>Well done!</span>';return}
+    const {x}=deck[di];$('#memItem').innerHTML=ico(x[0])+`<span>${x[1]}</span>`;$('#memAsk').textContent=x[2]?'Whose are they?':'Whose is it?';
+    $('#memAns').hidden=true;$('#memShow').hidden=false;$('#memRight').hidden=true;$('#memWrong').hidden=true;$('#memCount').textContent=`Thing ${di+1} of ${deck.length} · score ${ms}`};
+  const hide=()=>{clearInterval(timer);timer=null;left.textContent='';board.classList.add('hid');hideBtn.textContent='Show the board';$('#memPlay').hidden=false;deck=shuffle(O.flatMap(o=>o.it.map(x=>({o,x}))));di=0;ms=0;card()};
+  const unhide=()=>{board.classList.remove('hid');hideBtn.textContent='Hide and play'};
+  $('#memTimer').onclick=()=>{unhide();$('#memPlay').hidden=true;clearInterval(timer);let t=30;left.textContent=t+' s';timer=setInterval(()=>{t--;left.textContent=t+' s';if(t<=0)hide()},1000)};
+  hideBtn.onclick=()=>{if(board.classList.contains('hid')){unhide();$('#memPlay').hidden=true}else hide()};
+  $('#memShow').onclick=()=>{const {o,x}=deck[di];$('#memAns').innerHTML=`${x[2]?'They’re':'It’s'} <mark>${o.p}</mark> ${x[1]}.`;$('#memAns').hidden=false;$('#memShow').hidden=true;$('#memRight').hidden=false;$('#memWrong').hidden=false;$('#memRight').focus()};
+  $('#memRight').onclick=()=>{ms++;di++;card()};
+  $('#memWrong').onclick=()=>{di++;card()};
+  $('#memAgain').onclick=hide;
+}
+
+{ /* 6 riddles */
+  const RD=[['My mother’s sister is my…','aunt'],['My father’s father is my…','grandfather'],['My sister’s son is my…','nephew'],['My brother’s daughter is my…','niece'],['My aunt’s children are my…','cousins'],['My husband’s mother is my…','mother-in-law'],['My parents’ parents are my…','grandparents'],['My son’s wife is my…','daughter-in-law']];
+  const rid=$('#rid');
+  rid.innerHTML=RD.map(r=>`<button class="flip" aria-pressed="false"><span class="f">${r[0]}</span><span class="b">${r[1]}</span></button>`).join('');
+  rid.onclick=e=>{const b=e.target.closest('.flip');if(!b)return;b.setAttribute('aria-pressed',String(b.classList.toggle('on')))};
+}
+
+{ /* 7 wheel */
+  const WQ=['What’s your best friend’s name? How did you meet?','Describe your parents’ home. Is it a flat or a house?','What’s your favourite thing in your home? Whose was it before?','What’s your mum’s or dad’s favourite food? Can you cook it?','Whose birthday is next in your family? What will you give them?','Tell me about a friend’s or a relative’s pet.','Whose cooking is the best in your family?','Do you remember your grandparents’ home? What was it like?','Whose phone number do you know by heart?','Do you know your neighbours’ names? Are they friendly?','Whose advice is important to you? Why?','What’s your favourite perfume? Do you like your mum’s or your friend’s perfume?'];
+  const W=$('#wheel'),N=WQ.length,C=['#6B1E23','#E0574F','#646F4B','#F2B6A3'];
+  let s='<circle cx="150" cy="150" r="147" fill="#FFF8F0"/>';
+  for(let i=0;i<N;i++){const a1=i/N*2*Math.PI-Math.PI/2,a2=(i+1)/N*2*Math.PI-Math.PI/2,am=(a1+a2)/2;
+    s+=`<g data-i="${i}"><path d="M150 150L${(150+140*Math.cos(a1)).toFixed(1)} ${(150+140*Math.sin(a1)).toFixed(1)}A140 140 0 0 1 ${(150+140*Math.cos(a2)).toFixed(1)} ${(150+140*Math.sin(a2)).toFixed(1)}Z" fill="${C[i%4]}" stroke="#FFF8F0" stroke-width="2"/><text x="${(150+106*Math.cos(am)).toFixed(1)}" y="${(150+106*Math.sin(am)).toFixed(1)}" text-anchor="middle" dominant-baseline="central" font-family="Playfair Display,Georgia,serif" font-style="italic" font-weight="600" font-size="22" fill="${i%4===3?'#3B1517':'#FFF8F0'}">${i+1}</text></g>`}
+  W.innerHTML=s+'<circle cx="150" cy="150" r="146" fill="none" stroke="#C9A46A" stroke-width="3"/>';
+  let rot=0;const used=new Set(),sp=$('#spin'),wq=$('#wq');
+  sp.onclick=()=>{let pool=[...Array(N).keys()].filter(i=>!used.has(i));
+    if(!pool.length){used.clear();$$('#wheel g').forEach(g=>{g.style.opacity=''});pool=[...Array(N).keys()]}
+    const i=pool[Math.floor(Math.random()*pool.length)],c=(i+.5)*360/N;
+    rot=rot-rot%360+1800+(360-c);W.style.transform=`rotate(${rot}deg)`;sp.disabled=true;wq.classList.add('wait');
+    setTimeout(()=>{used.add(i);$(`#wheel g[data-i="${i}"]`).style.opacity='.35';$('#wqN').textContent=i+1;$('#wqT').textContent=WQ[i];wq.classList.remove('wait');sp.disabled=false;$('#wqLeft').textContent=used.size<N?`${N-used.size} questions left`:'That was the last one! Spin again to start over.'},RM?50:3500)};
+}
+
+{ /* 8 gift shop */
+  const SH=[['Women’s perfume',[['perfume','Rose Garden','4 900 ₽'],['perfume','Spring Peony','3 700 ₽']]],['Men’s perfume',[['perfume','Cedar Wood','4 200 ₽'],['perfume','Sea Salt','3 900 ₽']]],['Children’s corner',[['pencils','Pencil set','900 ₽'],['football','Football','1 200 ₽']]],['Pets’ corner',[['yarn','Cat toy','450 ₽'],['bone','Dog biscuits','350 ₽']]],['Grandparents’ gifts',[['teapot','Teapot','2 800 ₽'],['scarf','Warm scarf','1 900 ₽']]]];
+  $('#shop').innerHTML=SH.map(([t,its])=>`<div class="sec"><h4>${t}</h4>${its.map(([k,n,p])=>`<div class="item">${ico(k)}<span>${n}</span><b>${p.replace(' ',' ')}</b></div>`).join('')}</div>`).join('');
+}
+
+/* saved inputs: list, board, ticks */
+const fields=$$('[data-save]');
+fields.forEach(el=>{const k=el.id,cb=el.type==='checkbox';if(k in store){if(cb)el.checked=!!store[k];else el.value=store[k]}
+  el.addEventListener(cb?'change':'input',()=>{store[k]=cb?el.checked:el.value;save()})});
+$('#clearAll').onclick=()=>{fields.forEach(el=>{if(el.type==='checkbox')el.checked=false;else el.value=''});store={};save()};
+
+const start=d=>show(typeof d.stage==='number'?d.stage:fromHash(),false);
+window.claude?.hot?.snapshot?.(()=>({stage:cur}));
+window.claude?.hot?.ready?window.claude.hot.ready(start):start(window.claude?.hot?.data??{});
+}
+</script>
+</body>
+</html>
